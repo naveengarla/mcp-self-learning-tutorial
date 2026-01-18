@@ -22,3 +22,5 @@ What you learn
 - Tool schemas stay stable when the dataset schema is stable.
 - Prompt templates encode best-practice tool usage for end users.
 - Claude Desktop’s MCP panel can run multiple servers simultaneously.
+
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/01283f42-e96e-479c-9525-8a18fe5ff176" />
